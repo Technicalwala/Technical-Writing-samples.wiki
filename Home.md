@@ -1,7 +1,12 @@
+# Table of Contents
+1. [Overview](#Overview)
+2. [Heading 2](#Heading-2)
+3. [Let's Connect](#lets-connect)
+
 # Overview
 My Name is Pratik Meshram. <br>
 To get a clear idea of what I look like **THIS IS ME!** <br>
-![My Image]()
+![My Image](https://github.com/Technicalwala/Technical-Writing-samples/blob/main/unnamed.png) 
 
 | **Information type** | **Description** |
  --- | ---
