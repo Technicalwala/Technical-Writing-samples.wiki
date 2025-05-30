@@ -1,6 +1,7 @@
 # Overview
 My Name is Pratik Meshram. <br>
-To get a clear idea of what I look like **THIS IS ME!**
+To get a clear idea of what I look like **THIS IS ME!** <br>
+
 
 | **Information type** | **Description** |
  --- | ---
