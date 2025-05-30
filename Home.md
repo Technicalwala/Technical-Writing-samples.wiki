@@ -8,6 +8,12 @@ My Name is Pratik Meshram. <br>
 To get a clear idea of what I look like **THIS IS ME!** <br>
 ![My Image](https://github.com/Technicalwala/Technical-Writing-samples/blob/main/unnamed.png) 
 
+<div align="left"> 
+	<a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk"> 
+		<img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;"> 
+	</a> 
+</div>
+
 | **Information type** | **Description** |
  --- | ---
 | Concept | Use it to provide conceptual information, answering the question "What is this?" |
