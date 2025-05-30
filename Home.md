@@ -9,4 +9,8 @@ My Name is Pratik Meshram.
 
 ## Heading 2
 
-### Heading 3
+### Let's Connect
+I am <em> not </em> just any other writer. <br>
+I am **one of the best** in this field. <br> 
+From complete unawareness of this domain (Technical Writing) to showcasing my portfolio like a **Pro!** <br>
+Feel free to mail me at [pratikmeshram645@gmail.com](mailto:pratikmeshram645@gmail.com)
